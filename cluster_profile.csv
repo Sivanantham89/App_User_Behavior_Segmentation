@@ -1,0 +1,5 @@
+segment,app_version,sessions_per_week,avg_session_duration_min,daily_active_minutes,feature_clicks_per_session,notifications_opened_per_week,in_app_search_count,pages_viewed_per_session,crash_events_last_30_days,support_tickets_raised,days_since_last_login,ads_clicked_last_30_days,content_downloads,social_shares,rating_given,churn_risk_score,engagement_score,account_age_days
+High Engagement,1.48,8.01,13.13,45.03,11.95,5.01,3.98,13.45,0.34,1.1,22.02,6.0,2.98,2.01,3.67,0.5,64.87,599.76
+Moderate Engagement,2.05,8.0,13.09,45.34,12.0,5.0,4.0,13.46,0.28,0.0,21.95,5.99,3.03,1.99,3.67,0.5,65.08,606.25
+Low Engagement / At-Risk,1.1,7.98,13.05,44.9,12.04,5.01,3.97,13.44,0.0,0.0,22.11,5.97,2.97,2.0,3.66,0.5,64.83,605.82
+Occasional Users,1.21,7.97,13.09,45.1,12.02,4.95,3.99,13.57,1.31,0.03,22.08,5.99,3.0,1.98,3.67,0.51,65.23,599.79
